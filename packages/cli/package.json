@@ -1,0 +1,26 @@
+{
+  "name": "@chathub/cli",
+  "version": "0.1.0",
+  "description": "ChatHub CLI – export, browse, and search AI agent chats in your git repo",
+  "main": "dist/index.js",
+  "bin": {
+    "chathub": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@chathub/core": "workspace:*",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "commander": "^13.0.0",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/uuid": "^10.0.0",
+    "typescript": "^5.7.0"
+  }
+}
